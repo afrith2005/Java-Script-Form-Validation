@@ -1,0 +1,52 @@
+.form {
+    background-color: white;
+    border: solid;
+    padding: 20px;
+    width: 25%;
+    height: 85%;
+    position: absolute;
+    top: 7%;
+    left: 10%;
+    font-size: 25px;
+}
+
+h2 {
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: lightseagreen;
+    text-align: center;
+    width: 85%;
+    margin-left: 20px;
+}
+
+body {
+    background-color: lightseagreen;
+}
+
+.in {
+    padding: 8px;
+    width: 85%;
+}
+
+.preview {
+    background-color: white;
+    border: solid;
+    padding: 15px;
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    width: 20%;
+    font-size: 25px;
+}
+
+/* .head{
+    margin-top: 12%;
+    margin-left: 25%;
+    font-size: 35px;
+} */
+.errorfont {
+    font-size: 17px;
+}

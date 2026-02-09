@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="formvalidproj.css">
+</head>
+
+<body>
+    <div class="form">
+        <form>
+            <h2>Form Validation</h2><br />
+            <label>Full Name</label><br />
+            <input id="one" class="in" type="text" oninput="checkname()"><br />
+            <label id="namemsg" class="errorfont"></label><br />
+
+            <label>Email Address</label><br />
+            <input id="two" class="in" type="email" oninput="checkemail()"><br />
+            <label id="mailmsg" class="errorfont"></label><br />
+
+            <!-- <label>Password</label><br />
+            <input id="three" class="in" type="password"><br />
+            <label id="passwordmsg"></label><br /> -->
+
+            <label>Birth Date</label><br />
+            <input id="four" class="in" type="date" oninput="checkdob()"><br />
+            <label id="dobmsg" class="errorfont"></label><br />
+
+            <label>Gender</label><br />
+            <input  id="genmale" type="radio" name="gen" value="Male" oninput="checkgender()" />Male <input
+                id="genfemale" type="radio" name="gen" value="Female" oninput="checkgender()" />Female<br />
+            <label id="genmsg" class="errorfont"></label><br />
+
+            <label>Courses</label><br />
+            <input id="first" class="course" type="checkbox" value="C" oninput="checkcourses()">C
+            <input id="second" class="course" type="checkbox" value="HTML" oninput="checkcourses()">HTML
+            <input id="third" class="course" type="checkbox" value="Java" oninput="checkcourses()">Java
+            <input id="fourth" class="course" type="checkbox" value="Bootstrap" oninput="checkcourses()">Bootstrap<br />
+            <label id="coursemsg" class="errorfont"></label><br />
+
+            <button  type="button" onclick="preview()">Preview</button>
+        </form>
+    </div>
+
+    <div class="preview" id="content" style="display: none; ">
+        <h2> Form Preview</h2><br />
+        <label>Name:</label>
+        <span id="previewname"></span><br /><br/>
+        <label>MailID:</label>
+        <span id="previewmailid"></span><br /><br/>
+        <!-- <label>Password:</label>
+        <span id="previewpassword"></span><br/> -->
+        <label>DOB:</label>
+        <span id="previewdob"></span><br /><br/>
+        <label>Gender:</label>
+        <span id="previewgender"></span><br /><br/>
+        <label>Courses:</label>
+        <span id="previewcourses"></span><br /><br/>
+        <!-- <a href="form.html"><button>Submit</button></a> -->
+        <button onclick="page()">Submit</button>
+    </div>
+
+
+
+    <!-- <div class="head">
+        <h1>Form</h1>
+        <h1>Validation</h1>
+        <h1>JavaScript</h1>
+    </div> -->
+    <script src="formvalid.js">
+    </script>
+
+</body>
+
+</html>
